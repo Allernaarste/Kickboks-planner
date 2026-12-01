@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:58:51.997Z",
+  "updated": "2026-12-01T22:19:01.714Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-11-30T14:56:26.294Z",
+      "fetchedAt": "2026-12-01T22:16:31.115Z",
       "classes": [
         {
           "id": "c01",
@@ -485,7 +485,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-11-30T14:56:39.323Z",
+      "fetchedAt": "2026-12-01T22:16:46.022Z",
       "classes": [
         {
           "id": "s01",
@@ -612,7 +612,7 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "Kickboksen Techniek Najim",
+          "type": "Kickboksen Techniek Said",
           "level": ""
         },
         {
@@ -636,7 +636,7 @@
           "day": 2,
           "time": "20:00",
           "dur": 60,
-          "type": "Sparren Training Badr",
+          "type": "boksen & sparren Mustafa",
           "level": ""
         },
         {
@@ -652,7 +652,7 @@
           "day": 3,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 14 jaar .",
+          "type": "Jeugd Training 8 t/m 14 jaar Badr",
           "level": ""
         },
         {
@@ -716,7 +716,7 @@
           "day": 4,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 13 jaar Chaimae",
+          "type": "Jeugd Training 8 t/m 13 jaar Badr",
           "level": ""
         },
         {
@@ -724,7 +724,7 @@
           "day": 4,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar .",
+          "type": "Jeugd training tot 7 jaar Wassila",
           "level": ""
         },
         {
