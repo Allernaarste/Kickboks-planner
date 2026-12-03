@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:19:01.714Z",
+  "updated": "2026-12-03T03:31:24.666Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-01T22:16:31.115Z",
+      "fetchedAt": "2026-12-03T03:28:54.613Z",
       "classes": [
         {
           "id": "c01",
@@ -485,7 +485,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-01T22:16:46.022Z",
+      "fetchedAt": "2026-12-03T03:29:08.593Z",
       "classes": [
         {
           "id": "s01",
@@ -652,7 +652,7 @@
           "day": 3,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 14 jaar Badr",
+          "type": "Jeugd Training 8 t/m 14 jaar Vera",
           "level": ""
         },
         {
@@ -676,7 +676,7 @@
           "day": 3,
           "time": "19:00",
           "dur": 60,
-          "type": "Bokszaktraining Said",
+          "type": "Bokszaktraining Chaimae",
           "level": ""
         },
         {
@@ -700,7 +700,7 @@
           "day": 3,
           "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen PRO Niveau Said",
+          "type": "Kickboksen PRO Niveau André",
           "level": ""
         },
         {
@@ -732,7 +732,7 @@
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "Bokszaktraining Chaimae",
+          "type": "Bokszaktraining Badr",
           "level": ""
         },
         {
@@ -812,7 +812,7 @@
           "day": 5,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar Lotte",
+          "type": "Jeugd training tot 7 jaar Amin",
           "level": ""
         },
         {
