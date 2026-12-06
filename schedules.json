@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:01:09.413Z",
+  "updated": "2026-12-06T12:57:34.000Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-05T12:58:45.350Z",
+      "fetchedAt": "2026-12-06T12:55:14.409Z",
       "classes": [
         {
           "id": "c01",
@@ -485,7 +485,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-05T12:58:58.143Z",
+      "fetchedAt": "2026-12-06T12:55:26.854Z",
       "classes": [
         {
           "id": "s01",
@@ -500,7 +500,7 @@
           "day": 0,
           "time": "19:00",
           "dur": 60,
-          "type": "LADY'S ONLY Kickboks techniek Mounia",
+          "type": "LADY'S ONLY Kickboks techniek Khadija",
           "level": ""
         },
         {
