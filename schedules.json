@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:47:09.586Z",
+  "updated": "2026-12-08T15:15:37.746Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-07T14:44:39.404Z",
+      "fetchedAt": "2026-12-08T15:13:06.420Z",
       "classes": [
         {
           "id": "c01",
@@ -461,7 +461,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-07T14:44:52.552Z",
+      "fetchedAt": "2026-12-08T15:13:20.245Z",
       "classes": [
         {
           "id": "s01",
@@ -780,7 +780,7 @@
           "day": 5,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar .",
+          "type": "Jeugd training tot 7 jaar Wassila",
           "level": ""
         },
         {
