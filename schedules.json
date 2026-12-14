@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:54:51.818Z",
+  "updated": "2026-12-14T20:38:18.217Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-13T18:52:24.456Z",
+      "fetchedAt": "2026-12-14T20:36:00.628Z",
       "classes": [
         {
           "id": "c01",
@@ -273,7 +273,7 @@
           "day": 3,
           "time": "19:30",
           "dur": 60,
-          "type": "Zaktraining boksen",
+          "type": "Kickboksen Sparren",
           "level": ""
         },
         {
@@ -281,11 +281,19 @@
           "day": 3,
           "time": "19:30",
           "dur": 60,
-          "type": "MMA Sparren (Gevorderden)",
+          "type": "Zaktraining boksen",
           "level": ""
         },
         {
           "id": "c35",
+          "day": 3,
+          "time": "19:30",
+          "dur": 60,
+          "type": "MMA Sparren (Gevorderden)",
+          "level": ""
+        },
+        {
+          "id": "c36",
           "day": 3,
           "time": "19:45",
           "dur": 60,
@@ -293,7 +301,7 @@
           "level": ""
         },
         {
-          "id": "c36",
+          "id": "c37",
           "day": 4,
           "time": "09:00",
           "dur": 60,
@@ -301,7 +309,7 @@
           "level": ""
         },
         {
-          "id": "c37",
+          "id": "c38",
           "day": 4,
           "time": "18:00",
           "dur": 60,
@@ -309,7 +317,7 @@
           "level": ""
         },
         {
-          "id": "c38",
+          "id": "c39",
           "day": 4,
           "time": "18:00",
           "dur": 60,
@@ -317,19 +325,11 @@
           "level": ""
         },
         {
-          "id": "c39",
-          "day": 4,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Zaktraining kickboksen",
-          "level": ""
-        },
-        {
           "id": "c40",
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "KIDS Kickboksen 11 t/m 17 jaar",
+          "type": "Zaktraining kickboksen",
           "level": ""
         },
         {
@@ -337,15 +337,15 @@
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "MMA/Worstelen en cage control (Beginners)",
+          "type": "KIDS Kickboksen 11 t/m 17 jaar",
           "level": ""
         },
         {
           "id": "c42",
           "day": 4,
-          "time": "20:00",
+          "time": "19:00",
           "dur": 60,
-          "type": "Vrije Training",
+          "type": "MMA/Worstelen en cage control (Beginners)",
           "level": ""
         },
         {
@@ -353,15 +353,15 @@
           "day": 4,
           "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen techniek (vanaf 15 jaar)",
+          "type": "Vrije Training",
           "level": ""
         },
         {
           "id": "c44",
-          "day": 5,
-          "time": "09:00",
+          "day": 4,
+          "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen",
+          "type": "Kickboksen techniek (vanaf 15 jaar)",
           "level": ""
         },
         {
@@ -369,11 +369,19 @@
           "day": 5,
           "time": "09:00",
           "dur": 60,
-          "type": "Zaktraining kickboksen",
+          "type": "Kickboksen",
           "level": ""
         },
         {
           "id": "c46",
+          "day": 5,
+          "time": "09:00",
+          "dur": 60,
+          "type": "Zaktraining kickboksen",
+          "level": ""
+        },
+        {
+          "id": "c47",
           "day": 5,
           "time": "10:30",
           "dur": 60,
@@ -381,7 +389,7 @@
           "level": ""
         },
         {
-          "id": "c47",
+          "id": "c48",
           "day": 5,
           "time": "18:30",
           "dur": 60,
@@ -389,7 +397,7 @@
           "level": ""
         },
         {
-          "id": "c48",
+          "id": "c49",
           "day": 5,
           "time": "18:30",
           "dur": 60,
@@ -397,7 +405,7 @@
           "level": ""
         },
         {
-          "id": "c49",
+          "id": "c50",
           "day": 5,
           "time": "19:00",
           "dur": 60,
@@ -405,7 +413,7 @@
           "level": ""
         },
         {
-          "id": "c50",
+          "id": "c51",
           "day": 5,
           "time": "19:30",
           "dur": 60,
@@ -413,7 +421,7 @@
           "level": ""
         },
         {
-          "id": "c51",
+          "id": "c52",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -421,7 +429,7 @@
           "level": ""
         },
         {
-          "id": "c52",
+          "id": "c53",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -429,7 +437,7 @@
           "level": ""
         },
         {
-          "id": "c53",
+          "id": "c54",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -437,7 +445,7 @@
           "level": ""
         },
         {
-          "id": "c54",
+          "id": "c55",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -445,11 +453,19 @@
           "level": ""
         },
         {
-          "id": "c55",
+          "id": "c56",
           "day": 6,
           "time": "10:00",
           "dur": 60,
           "type": "KIDS Kickboksen t/m 12",
+          "level": ""
+        },
+        {
+          "id": "c57",
+          "day": 6,
+          "time": "11:00",
+          "dur": 60,
+          "type": "KIDS Worstelen 6 t/m 14 jr",
           "level": ""
         }
       ]
@@ -461,7 +477,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-13T18:52:37.528Z",
+      "fetchedAt": "2026-12-14T20:36:13.388Z",
       "classes": [
         {
           "id": "s01",
@@ -492,7 +508,7 @@
           "day": 1,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar Lotte",
+          "type": "Jeugd training tot 7 jaar Amin",
           "level": ""
         },
         {
@@ -546,9 +562,9 @@
         {
           "id": "s11",
           "day": 2,
-          "time": "18:00",
+          "time": "16:30",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 13 jaar .",
+          "type": "Worstel Training Jeugd Ilias",
           "level": ""
         },
         {
@@ -556,11 +572,19 @@
           "day": 2,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar Vera",
+          "type": "Jeugd Training 8 t/m 13 jaar Mounia",
           "level": ""
         },
         {
           "id": "s13",
+          "day": 2,
+          "time": "18:00",
+          "dur": 60,
+          "type": "Jeugd training tot 7 jaar Pim",
+          "level": ""
+        },
+        {
+          "id": "s14",
           "day": 2,
           "time": "18:30",
           "dur": 60,
@@ -568,19 +592,11 @@
           "level": ""
         },
         {
-          "id": "s14",
-          "day": 2,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Bokszaktraining Micah",
-          "level": ""
-        },
-        {
           "id": "s15",
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "Kickboksen Techniek Said",
+          "type": "Bokszaktraining Micah",
           "level": ""
         },
         {
@@ -588,11 +604,19 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "P T A André",
+          "type": "Kickboksen Techniek Said",
           "level": ""
         },
         {
           "id": "s17",
+          "day": 2,
+          "time": "19:00",
+          "dur": 60,
+          "type": "P T A André",
+          "level": ""
+        },
+        {
+          "id": "s18",
           "day": 2,
           "time": "19:30",
           "dur": 60,
@@ -600,15 +624,15 @@
           "level": ""
         },
         {
-          "id": "s18",
+          "id": "s19",
           "day": 2,
           "time": "20:00",
           "dur": 60,
-          "type": "Boksen Mustafa",
+          "type": "sparren kickboksen Mustafa",
           "level": ""
         },
         {
-          "id": "s19",
+          "id": "s20",
           "day": 2,
           "time": "20:15",
           "dur": 60,
@@ -616,15 +640,15 @@
           "level": ""
         },
         {
-          "id": "s20",
+          "id": "s21",
           "day": 3,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 14 jaar Vera",
+          "type": "Jeugd Training 8 t/m 14 jaar .",
           "level": ""
         },
         {
-          "id": "s21",
+          "id": "s22",
           "day": 3,
           "time": "17:00",
           "dur": 60,
@@ -632,19 +656,11 @@
           "level": ""
         },
         {
-          "id": "s22",
+          "id": "s23",
           "day": 3,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd Wedstrijd Groep .",
-          "level": ""
-        },
-        {
-          "id": "s23",
-          "day": 3,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Bokszaktraining Haytam",
+          "type": "Jeugd Wedstrijd Groep Hamza &",
           "level": ""
         },
         {
@@ -652,15 +668,15 @@
           "day": 3,
           "time": "19:00",
           "dur": 60,
-          "type": "Kickboksen Techniek Micah",
+          "type": "Bokszaktraining Said",
           "level": ""
         },
         {
           "id": "s25",
           "day": 3,
-          "time": "20:00",
+          "time": "19:00",
           "dur": 60,
-          "type": "Bokszaktraining Badr",
+          "type": "Kickboksen Techniek Micah",
           "level": ""
         },
         {
@@ -668,11 +684,19 @@
           "day": 3,
           "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen PRO Niveau Said",
+          "type": "Bokszaktraining Michael",
           "level": ""
         },
         {
           "id": "s27",
+          "day": 3,
+          "time": "20:00",
+          "dur": 60,
+          "type": "Kickboksen PRO Niveau Said",
+          "level": ""
+        },
+        {
+          "id": "s28",
           "day": 4,
           "time": "09:15",
           "dur": 60,
@@ -680,7 +704,7 @@
           "level": ""
         },
         {
-          "id": "s28",
+          "id": "s29",
           "day": 4,
           "time": "18:00",
           "dur": 60,
@@ -688,19 +712,11 @@
           "level": ""
         },
         {
-          "id": "s29",
+          "id": "s30",
           "day": 4,
           "time": "18:00",
           "dur": 60,
           "type": "Jeugd training tot 7 jaar Wassila",
-          "level": ""
-        },
-        {
-          "id": "s30",
-          "day": 4,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Bokszaktraining Chaimae",
           "level": ""
         },
         {
@@ -708,7 +724,7 @@
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "Kickboksen Techniek Haytam",
+          "type": "Bokszaktraining Chaimae",
           "level": ""
         },
         {
@@ -716,7 +732,7 @@
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "Kracht - Circuit Training André",
+          "type": "Kickboksen Techniek Haytam",
           "level": ""
         },
         {
@@ -724,19 +740,27 @@
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "P T A André",
+          "type": "Kracht - Circuit Training André",
           "level": ""
         },
         {
           "id": "s34",
           "day": 4,
-          "time": "20:00",
+          "time": "19:00",
           "dur": 60,
-          "type": "Boksen Mustafa",
+          "type": "P T A André",
           "level": ""
         },
         {
           "id": "s35",
+          "day": 4,
+          "time": "20:00",
+          "dur": 60,
+          "type": "sparren kickboksen Mustafa",
+          "level": ""
+        },
+        {
+          "id": "s36",
           "day": 4,
           "time": "20:15",
           "dur": 60,
@@ -744,7 +768,7 @@
           "level": ""
         },
         {
-          "id": "s36",
+          "id": "s37",
           "day": 5,
           "time": "09:30",
           "dur": 60,
@@ -752,7 +776,7 @@
           "level": ""
         },
         {
-          "id": "s37",
+          "id": "s38",
           "day": 5,
           "time": "09:30",
           "dur": 60,
@@ -760,7 +784,7 @@
           "level": ""
         },
         {
-          "id": "s38",
+          "id": "s39",
           "day": 5,
           "time": "18:00",
           "dur": 60,
@@ -768,23 +792,23 @@
           "level": ""
         },
         {
-          "id": "s39",
-          "day": 5,
-          "time": "18:00",
-          "dur": 60,
-          "type": "Jeugd Wedstrijd Groep Badr",
-          "level": ""
-        },
-        {
           "id": "s40",
           "day": 5,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar Wassila",
+          "type": "Jeugd Wedstrijd Groep .",
           "level": ""
         },
         {
           "id": "s41",
+          "day": 5,
+          "time": "18:00",
+          "dur": 60,
+          "type": "Jeugd training tot 7 jaar Pim",
+          "level": ""
+        },
+        {
+          "id": "s42",
           "day": 5,
           "time": "19:00",
           "dur": 60,
@@ -792,7 +816,7 @@
           "level": ""
         },
         {
-          "id": "s42",
+          "id": "s43",
           "day": 5,
           "time": "20:00",
           "dur": 60,
@@ -800,7 +824,7 @@
           "level": ""
         },
         {
-          "id": "s43",
+          "id": "s44",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -808,7 +832,7 @@
           "level": ""
         },
         {
-          "id": "s44",
+          "id": "s45",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -816,7 +840,7 @@
           "level": ""
         },
         {
-          "id": "s45",
+          "id": "s46",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -824,7 +848,7 @@
           "level": ""
         },
         {
-          "id": "s46",
+          "id": "s47",
           "day": 6,
           "time": "11:00",
           "dur": 60,
