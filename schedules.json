@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:59:12.542Z",
+  "updated": "2026-12-21T11:35:23.239Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-20T09:56:55.328Z",
+      "fetchedAt": "2026-12-21T11:33:04.070Z",
       "classes": [
         {
           "id": "c01",
@@ -111,9 +111,9 @@
         {
           "id": "c13",
           "day": 1,
-          "time": "19:30",
+          "time": "18:30",
           "dur": 60,
-          "type": "Zaktraining boksen",
+          "type": "Hyrox",
           "level": ""
         },
         {
@@ -121,7 +121,7 @@
           "day": 1,
           "time": "19:30",
           "dur": 60,
-          "type": "MMA/Grappling (Beginners-Gevorderden)",
+          "type": "Zaktraining boksen",
           "level": ""
         },
         {
@@ -129,11 +129,19 @@
           "day": 1,
           "time": "19:30",
           "dur": 60,
-          "type": "Hyrox Vrij Trainen",
+          "type": "MMA/Grappling (Beginners-Gevorderden)",
           "level": ""
         },
         {
           "id": "c16",
+          "day": 1,
+          "time": "19:30",
+          "dur": 60,
+          "type": "Hyrox Vrij Trainen",
+          "level": ""
+        },
+        {
+          "id": "c17",
           "day": 1,
           "time": "20:00",
           "dur": 60,
@@ -141,17 +149,9 @@
           "level": ""
         },
         {
-          "id": "c17",
-          "day": 2,
-          "time": "09:00",
-          "dur": 60,
-          "type": "Zaktraining kickboksen",
-          "level": ""
-        },
-        {
           "id": "c18",
           "day": 2,
-          "time": "18:00",
+          "time": "09:00",
           "dur": 60,
           "type": "Zaktraining kickboksen",
           "level": ""
@@ -161,15 +161,15 @@
           "day": 2,
           "time": "18:00",
           "dur": 60,
-          "type": "KIDS Kickboksen 5 t/m 10 jaar",
+          "type": "Zaktraining kickboksen",
           "level": ""
         },
         {
           "id": "c20",
           "day": 2,
-          "time": "19:00",
+          "time": "18:00",
           "dur": 60,
-          "type": "Zaktraining kickboksen",
+          "type": "KIDS Kickboksen 5 t/m 10 jaar",
           "level": ""
         },
         {
@@ -177,7 +177,7 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "KIDS Kickboksen 11 t/m 17 jaar",
+          "type": "Zaktraining kickboksen",
           "level": ""
         },
         {
@@ -185,15 +185,15 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "MMA Compleet (Beginners-Gevorderden)",
+          "type": "KIDS Kickboksen 11 t/m 17 jaar",
           "level": ""
         },
         {
           "id": "c23",
           "day": 2,
-          "time": "20:00",
+          "time": "19:00",
           "dur": 60,
-          "type": "Vrije Training",
+          "type": "MMA Compleet (Beginners-Gevorderden)",
           "level": ""
         },
         {
@@ -201,7 +201,7 @@
           "day": 2,
           "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen techniek (vanaf 15 jaar)",
+          "type": "Vrije Training",
           "level": ""
         },
         {
@@ -209,15 +209,15 @@
           "day": 2,
           "time": "20:00",
           "dur": 60,
-          "type": "MMA/Worstelen en Cage control (Gevorderden)",
+          "type": "Kickboksen techniek (vanaf 15 jaar)",
           "level": ""
         },
         {
           "id": "c26",
-          "day": 3,
-          "time": "09:00",
+          "day": 2,
+          "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen",
+          "type": "MMA/Worstelen en Cage control (Gevorderden)",
           "level": ""
         },
         {
@@ -225,11 +225,19 @@
           "day": 3,
           "time": "09:00",
           "dur": 60,
-          "type": "Zaktraining kickboksen",
+          "type": "Kickboksen",
           "level": ""
         },
         {
           "id": "c28",
+          "day": 3,
+          "time": "09:00",
+          "dur": 60,
+          "type": "Zaktraining kickboksen",
+          "level": ""
+        },
+        {
+          "id": "c29",
           "day": 3,
           "time": "11:00",
           "dur": 60,
@@ -237,19 +245,11 @@
           "level": ""
         },
         {
-          "id": "c29",
-          "day": 3,
-          "time": "18:30",
-          "dur": 60,
-          "type": "Kickboksen",
-          "level": ""
-        },
-        {
           "id": "c30",
           "day": 3,
           "time": "18:30",
           "dur": 60,
-          "type": "Zaktraining kickboksen",
+          "type": "Kickboksen",
           "level": ""
         },
         {
@@ -257,7 +257,7 @@
           "day": 3,
           "time": "18:30",
           "dur": 60,
-          "type": "KIDS Zaktraining 6 t/m 12 jaar",
+          "type": "Zaktraining kickboksen",
           "level": ""
         },
         {
@@ -265,15 +265,15 @@
           "day": 3,
           "time": "18:30",
           "dur": 60,
-          "type": "Hyrox",
+          "type": "KIDS Zaktraining 6 t/m 12 jaar",
           "level": ""
         },
         {
           "id": "c33",
           "day": 3,
-          "time": "19:30",
+          "time": "18:30",
           "dur": 60,
-          "type": "Kickboksen Sparren",
+          "type": "Hyrox",
           "level": ""
         },
         {
@@ -281,7 +281,7 @@
           "day": 3,
           "time": "19:30",
           "dur": 60,
-          "type": "Zaktraining boksen",
+          "type": "Kickboksen Sparren",
           "level": ""
         },
         {
@@ -289,11 +289,19 @@
           "day": 3,
           "time": "19:30",
           "dur": 60,
-          "type": "MMA Sparren (Gevorderden)",
+          "type": "Zaktraining boksen",
           "level": ""
         },
         {
           "id": "c36",
+          "day": 3,
+          "time": "19:30",
+          "dur": 60,
+          "type": "MMA Sparren (Gevorderden)",
+          "level": ""
+        },
+        {
+          "id": "c37",
           "day": 3,
           "time": "19:45",
           "dur": 60,
@@ -301,7 +309,7 @@
           "level": ""
         },
         {
-          "id": "c37",
+          "id": "c38",
           "day": 4,
           "time": "09:00",
           "dur": 60,
@@ -309,7 +317,7 @@
           "level": ""
         },
         {
-          "id": "c38",
+          "id": "c39",
           "day": 4,
           "time": "18:00",
           "dur": 60,
@@ -317,7 +325,7 @@
           "level": ""
         },
         {
-          "id": "c39",
+          "id": "c40",
           "day": 4,
           "time": "18:00",
           "dur": 60,
@@ -325,19 +333,11 @@
           "level": ""
         },
         {
-          "id": "c40",
-          "day": 4,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Zaktraining kickboksen",
-          "level": ""
-        },
-        {
           "id": "c41",
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "KIDS Kickboksen 11 t/m 17 jaar",
+          "type": "Zaktraining kickboksen",
           "level": ""
         },
         {
@@ -345,15 +345,15 @@
           "day": 4,
           "time": "19:00",
           "dur": 60,
-          "type": "MMA/Worstelen en cage control (Beginners)",
+          "type": "KIDS Kickboksen 11 t/m 17 jaar",
           "level": ""
         },
         {
           "id": "c43",
           "day": 4,
-          "time": "20:00",
+          "time": "19:00",
           "dur": 60,
-          "type": "Vrije Training",
+          "type": "MMA/Worstelen en cage control (Beginners)",
           "level": ""
         },
         {
@@ -361,15 +361,15 @@
           "day": 4,
           "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen techniek (vanaf 15 jaar)",
+          "type": "Vrije Training",
           "level": ""
         },
         {
           "id": "c45",
-          "day": 5,
-          "time": "09:00",
+          "day": 4,
+          "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen",
+          "type": "Kickboksen techniek (vanaf 15 jaar)",
           "level": ""
         },
         {
@@ -377,11 +377,19 @@
           "day": 5,
           "time": "09:00",
           "dur": 60,
-          "type": "Zaktraining kickboksen",
+          "type": "Kickboksen",
           "level": ""
         },
         {
           "id": "c47",
+          "day": 5,
+          "time": "09:00",
+          "dur": 60,
+          "type": "Zaktraining kickboksen",
+          "level": ""
+        },
+        {
+          "id": "c48",
           "day": 5,
           "time": "10:30",
           "dur": 60,
@@ -389,7 +397,7 @@
           "level": ""
         },
         {
-          "id": "c48",
+          "id": "c49",
           "day": 5,
           "time": "18:30",
           "dur": 60,
@@ -397,7 +405,7 @@
           "level": ""
         },
         {
-          "id": "c49",
+          "id": "c50",
           "day": 5,
           "time": "18:30",
           "dur": 60,
@@ -405,7 +413,7 @@
           "level": ""
         },
         {
-          "id": "c50",
+          "id": "c51",
           "day": 5,
           "time": "19:00",
           "dur": 60,
@@ -413,7 +421,7 @@
           "level": ""
         },
         {
-          "id": "c51",
+          "id": "c52",
           "day": 5,
           "time": "19:30",
           "dur": 60,
@@ -421,7 +429,7 @@
           "level": ""
         },
         {
-          "id": "c52",
+          "id": "c53",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -429,7 +437,7 @@
           "level": ""
         },
         {
-          "id": "c53",
+          "id": "c54",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -437,7 +445,7 @@
           "level": ""
         },
         {
-          "id": "c54",
+          "id": "c55",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -445,7 +453,7 @@
           "level": ""
         },
         {
-          "id": "c55",
+          "id": "c56",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -453,7 +461,15 @@
           "level": ""
         },
         {
-          "id": "c56",
+          "id": "c57",
+          "day": 6,
+          "time": "10:00",
+          "dur": 60,
+          "type": "Hyrox",
+          "level": ""
+        },
+        {
+          "id": "c58",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -461,7 +477,7 @@
           "level": ""
         },
         {
-          "id": "c57",
+          "id": "c59",
           "day": 6,
           "time": "11:00",
           "dur": 60,
@@ -477,7 +493,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-20T09:57:07.665Z",
+      "fetchedAt": "2026-12-21T11:33:16.129Z",
       "classes": [
         {
           "id": "s01",
@@ -588,7 +604,7 @@
           "day": 2,
           "time": "18:30",
           "dur": 60,
-          "type": "Kracht - Circuit Training André",
+          "type": "Kracht - Circuit Training Luke",
           "level": ""
         },
         {
@@ -612,7 +628,7 @@
           "day": 2,
           "time": "19:30",
           "dur": 60,
-          "type": "Kracht - Circuit Training André",
+          "type": "Kracht - Circuit Training Luke",
           "level": ""
         },
         {
@@ -620,7 +636,7 @@
           "day": 2,
           "time": "20:00",
           "dur": 60,
-          "type": "sparren kickboksen Mustafa",
+          "type": "Boksen Mustafa",
           "level": ""
         },
         {
@@ -636,7 +652,7 @@
           "day": 3,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 14 jaar Said",
+          "type": "Jeugd Training 8 t/m 14 jaar .",
           "level": ""
         },
         {
@@ -685,150 +701,6 @@
           "time": "20:00",
           "dur": 60,
           "type": "Kickboksen PRO Niveau Said",
-          "level": ""
-        },
-        {
-          "id": "s27",
-          "day": 4,
-          "time": "09:15",
-          "dur": 60,
-          "type": "LADY'S ONLY Kickboks techniek Mounia",
-          "level": ""
-        },
-        {
-          "id": "s28",
-          "day": 4,
-          "time": "18:00",
-          "dur": 60,
-          "type": "Jeugd Training 8 t/m 13 jaar Badr",
-          "level": ""
-        },
-        {
-          "id": "s29",
-          "day": 4,
-          "time": "18:00",
-          "dur": 60,
-          "type": "Jeugd training tot 7 jaar Wassila",
-          "level": ""
-        },
-        {
-          "id": "s30",
-          "day": 4,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Bokszaktraining Chaimae",
-          "level": ""
-        },
-        {
-          "id": "s31",
-          "day": 4,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Kickboksen Techniek Haytam",
-          "level": ""
-        },
-        {
-          "id": "s32",
-          "day": 4,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Kracht - Circuit Training André",
-          "level": ""
-        },
-        {
-          "id": "s33",
-          "day": 4,
-          "time": "20:00",
-          "dur": 60,
-          "type": "sparren kickboksen Mustafa",
-          "level": ""
-        },
-        {
-          "id": "s34",
-          "day": 4,
-          "time": "20:15",
-          "dur": 60,
-          "type": "LADY'S ONLY Kickboks techniek Chaimae",
-          "level": ""
-        },
-        {
-          "id": "s35",
-          "day": 5,
-          "time": "09:30",
-          "dur": 60,
-          "type": "LADIES ONLY Kracht training Loraine",
-          "level": ""
-        },
-        {
-          "id": "s36",
-          "day": 5,
-          "time": "09:30",
-          "dur": 60,
-          "type": "LADY´S ONLY Sparren/ bokszak Khadija",
-          "level": ""
-        },
-        {
-          "id": "s37",
-          "day": 5,
-          "time": "18:00",
-          "dur": 60,
-          "type": "Jeugd Training 8 t/m 13 jaar Badr",
-          "level": ""
-        },
-        {
-          "id": "s38",
-          "day": 5,
-          "time": "18:00",
-          "dur": 60,
-          "type": "Jeugd Wedstrijd Groep .",
-          "level": ""
-        },
-        {
-          "id": "s39",
-          "day": 5,
-          "time": "18:00",
-          "dur": 60,
-          "type": "Jeugd training tot 7 jaar Pim",
-          "level": ""
-        },
-        {
-          "id": "s40",
-          "day": 5,
-          "time": "19:00",
-          "dur": 60,
-          "type": "Bokszaktraining Badr",
-          "level": ""
-        },
-        {
-          "id": "s41",
-          "day": 5,
-          "time": "20:00",
-          "dur": 60,
-          "type": "Kickboksen PRO Niveau Said",
-          "level": ""
-        },
-        {
-          "id": "s42",
-          "day": 6,
-          "time": "10:00",
-          "dur": 60,
-          "type": "Bokszaktraining Micah",
-          "level": ""
-        },
-        {
-          "id": "s43",
-          "day": 6,
-          "time": "10:00",
-          "dur": 60,
-          "type": "Kracht - Circuit Training André",
-          "level": ""
-        },
-        {
-          "id": "s44",
-          "day": 6,
-          "time": "11:00",
-          "dur": 60,
-          "type": "Kickboksen beginners & gevorderden Micah",
           "level": ""
         }
       ]
