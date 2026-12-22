@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:35:23.239Z",
+  "updated": "2026-12-22T11:03:57.085Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-21T11:33:04.070Z",
+      "fetchedAt": "2026-12-22T11:01:37.654Z",
       "classes": [
         {
           "id": "c01",
@@ -493,7 +493,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-21T11:33:16.129Z",
+      "fetchedAt": "2026-12-22T11:01:50.000Z",
       "classes": [
         {
           "id": "s01",
@@ -524,7 +524,7 @@
           "day": 1,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar Amin",
+          "type": "Jeugd training tot 7 jaar .",
           "level": ""
         },
         {
@@ -602,9 +602,9 @@
         {
           "id": "s14",
           "day": 2,
-          "time": "18:30",
+          "time": "19:00",
           "dur": 60,
-          "type": "Kracht - Circuit Training Luke",
+          "type": "Bokszaktraining Micah",
           "level": ""
         },
         {
@@ -612,7 +612,7 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "Bokszaktraining Micah",
+          "type": "Kickboksen Techniek Said",
           "level": ""
         },
         {
@@ -620,19 +620,11 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "Kickboksen Techniek Said",
-          "level": ""
-        },
-        {
-          "id": "s17",
-          "day": 2,
-          "time": "19:30",
-          "dur": 60,
           "type": "Kracht - Circuit Training Luke",
           "level": ""
         },
         {
-          "id": "s18",
+          "id": "s17",
           "day": 2,
           "time": "20:00",
           "dur": 60,
@@ -640,7 +632,7 @@
           "level": ""
         },
         {
-          "id": "s19",
+          "id": "s18",
           "day": 2,
           "time": "20:15",
           "dur": 60,
@@ -648,7 +640,7 @@
           "level": ""
         },
         {
-          "id": "s20",
+          "id": "s19",
           "day": 3,
           "time": "17:00",
           "dur": 60,
@@ -656,7 +648,7 @@
           "level": ""
         },
         {
-          "id": "s21",
+          "id": "s20",
           "day": 3,
           "time": "17:00",
           "dur": 60,
@@ -664,7 +656,7 @@
           "level": ""
         },
         {
-          "id": "s22",
+          "id": "s21",
           "day": 3,
           "time": "18:00",
           "dur": 60,
@@ -672,7 +664,7 @@
           "level": ""
         },
         {
-          "id": "s23",
+          "id": "s22",
           "day": 3,
           "time": "19:00",
           "dur": 60,
@@ -680,7 +672,7 @@
           "level": ""
         },
         {
-          "id": "s24",
+          "id": "s23",
           "day": 3,
           "time": "19:00",
           "dur": 60,
@@ -688,7 +680,7 @@
           "level": ""
         },
         {
-          "id": "s25",
+          "id": "s24",
           "day": 3,
           "time": "20:00",
           "dur": 60,
@@ -696,11 +688,19 @@
           "level": ""
         },
         {
-          "id": "s26",
+          "id": "s25",
           "day": 3,
           "time": "20:00",
           "dur": 60,
           "type": "Kickboksen PRO Niveau Said",
+          "level": ""
+        },
+        {
+          "id": "s26",
+          "day": 4,
+          "time": "09:15",
+          "dur": 60,
+          "type": "LADIES ONLY Kickboks techniek Chaimae",
           "level": ""
         }
       ]
