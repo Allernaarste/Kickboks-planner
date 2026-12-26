@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:23:32.447Z",
+  "updated": "2026-12-26T10:52:14.336Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -10,7 +10,7 @@
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-25T11:21:13.428Z",
+      "fetchedAt": "2026-12-26T10:50:02.392Z",
       "classes": [
         {
           "id": "c01",
@@ -493,7 +493,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-25T11:21:29.851Z",
+      "fetchedAt": "2026-12-26T10:50:14.653Z",
       "classes": [
         {
           "id": "s01",
