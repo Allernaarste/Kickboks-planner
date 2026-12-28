@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:06:07.145Z",
+  "updated": "2026-12-28T12:52:38.145Z",
   "note": "Automatisch bijgewerkt door GitHub Actions",
   "schools": {
     "colosseum": {
@@ -8,9 +8,9 @@
       "addr": "Utrecht",
       "workit": true,
       "workitUrl": "https://workit.nl/locaties/4251-the-colosseum-gym",
-      "live": false,
-      "source": "stale",
-      "fetchedAt": "2026-12-26T10:50:02.392Z",
+      "live": true,
+      "source": "dom",
+      "fetchedAt": "2026-12-28T12:50:17.502Z",
       "classes": [
         {
           "id": "c01",
@@ -407,21 +407,13 @@
         {
           "id": "c50",
           "day": 5,
-          "time": "18:30",
-          "dur": 60,
-          "type": "Boksles",
-          "level": ""
-        },
-        {
-          "id": "c51",
-          "day": 5,
           "time": "19:00",
           "dur": 60,
           "type": "MMA/Grappling (Beginners-Gevorderden)",
           "level": ""
         },
         {
-          "id": "c52",
+          "id": "c51",
           "day": 5,
           "time": "19:30",
           "dur": 60,
@@ -429,7 +421,7 @@
           "level": ""
         },
         {
-          "id": "c53",
+          "id": "c52",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -437,15 +429,7 @@
           "level": ""
         },
         {
-          "id": "c54",
-          "day": 6,
-          "time": "09:00",
-          "dur": 60,
-          "type": "Hyrox",
-          "level": ""
-        },
-        {
-          "id": "c55",
+          "id": "c53",
           "day": 6,
           "time": "09:00",
           "dur": 60,
@@ -453,7 +437,7 @@
           "level": ""
         },
         {
-          "id": "c56",
+          "id": "c54",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -461,7 +445,7 @@
           "level": ""
         },
         {
-          "id": "c57",
+          "id": "c55",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -469,7 +453,7 @@
           "level": ""
         },
         {
-          "id": "c58",
+          "id": "c56",
           "day": 6,
           "time": "10:00",
           "dur": 60,
@@ -477,7 +461,7 @@
           "level": ""
         },
         {
-          "id": "c59",
+          "id": "c57",
           "day": 6,
           "time": "11:00",
           "dur": 60,
@@ -493,7 +477,7 @@
       "workit": true,
       "live": true,
       "source": "dom",
-      "fetchedAt": "2026-12-27T11:03:26.453Z",
+      "fetchedAt": "2026-12-28T12:50:30.385Z",
       "classes": [
         {
           "id": "s01",
@@ -524,7 +508,7 @@
           "day": 1,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar .",
+          "type": "Jeugd training tot 7 jaar Amin",
           "level": ""
         },
         {
@@ -588,7 +572,7 @@
           "day": 2,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 13 jaar Badr",
+          "type": "Jeugd Training 8 t/m 13 jaar Wassila",
           "level": ""
         },
         {
@@ -596,7 +580,7 @@
           "day": 2,
           "time": "18:00",
           "dur": 60,
-          "type": "Jeugd training tot 7 jaar Pim",
+          "type": "Jeugd training tot 7 jaar Vera",
           "level": ""
         },
         {
@@ -612,7 +596,7 @@
           "day": 2,
           "time": "19:00",
           "dur": 60,
-          "type": "Kickboksen Techniek Mohamed Amin",
+          "type": "Kickboksen Techniek Najim",
           "level": ""
         },
         {
@@ -644,7 +628,7 @@
           "day": 3,
           "time": "17:00",
           "dur": 60,
-          "type": "Jeugd Training 8 t/m 14 jaar Badr",
+          "type": "Jeugd Training 8 t/m 14 jaar .",
           "level": ""
         },
         {
@@ -668,7 +652,7 @@
           "day": 3,
           "time": "19:00",
           "dur": 60,
-          "type": "Bokszaktraining Chaimae",
+          "type": "Bokszaktraining Said",
           "level": ""
         },
         {
@@ -692,15 +676,39 @@
           "day": 3,
           "time": "20:00",
           "dur": 60,
-          "type": "Kickboksen PRO Niveau .",
+          "type": "Kickboksen PRO Niveau Said",
           "level": ""
         },
         {
           "id": "s26",
           "day": 4,
-          "time": "09:15",
+          "time": "10:15",
           "dur": 60,
-          "type": "LADIES ONLY Kickboks techniek Chaimae",
+          "type": "LADIES ONLY Kickboks techniek Mounia",
+          "level": ""
+        },
+        {
+          "id": "s27",
+          "day": 6,
+          "time": "10:00",
+          "dur": 60,
+          "type": "Bokszaktraining Micah",
+          "level": ""
+        },
+        {
+          "id": "s28",
+          "day": 6,
+          "time": "10:00",
+          "dur": 60,
+          "type": "Kracht - Circuit Training Luke",
+          "level": ""
+        },
+        {
+          "id": "s29",
+          "day": 6,
+          "time": "11:00",
+          "dur": 60,
+          "type": "Kickboksen beginners & gevorderden Micah",
           "level": ""
         }
       ]
